@@ -1,0 +1,6 @@
+name = input("Enter your name:")
+print("Welcome,",name)
+print("Today is day 1 of my GitHub streak"!)
+print("Hello Github!")
+print("Day 1 of my GitHub streak")
+print("Learning Python every day")
